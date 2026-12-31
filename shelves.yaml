@@ -1,0 +1,15 @@
+# Posisi tiap rak di PETA (frame "map"), satuan meter dan radian.
+# Isi otomatis: arahkan robot ke depan rak (teleop), lalu jalankan
+#   ./scripts/save_shelf.sh C1
+# DOCK = titik awal / tempat robot kembali.
+DOCK: {x: 0.0, y: 0.0, yaw: 0.0}
+A1: {x: 0.0, y: 0.0, yaw: 0.0}
+A2: {x: 0.0, y: 0.0, yaw: 0.0}
+B1: {x: 0.0, y: 0.0, yaw: 0.0}
+B2: {x: 0.0, y: 0.0, yaw: 0.0}
+C1: {x: 0.0, y: 0.0, yaw: 0.0}
+C2: {x: 0.0, y: 0.0, yaw: 0.0}
+D1: {x: 0.0, y: 0.0, yaw: 0.0}
+D2: {x: 0.0, y: 0.0, yaw: 0.0}
+E1: {x: 0.0, y: 0.0, yaw: 0.0}
+E2: {x: 0.0, y: 0.0, yaw: 0.0}

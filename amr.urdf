@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!-- Model sederhana robot AMR. Ukur robot Anda lalu sesuaikan angka-angka di bawah. -->
+<robot name="amr">
+  <!-- Titik di lantai, tepat di bawah tengah poros roda -->
+  <link name="base_footprint"/>
+
+  <link name="base_link">
+    <visual>
+      <geometry><cylinder radius="0.15" length="0.08"/></geometry>
+      <material name="hijau"><color rgba="0.08 0.36 0.24 1"/></material>
+    </visual>
+  </link>
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.05"/>            <!-- tinggi badan robot dari lantai -->
+  </joint>
+
+  <link name="laser">
+    <visual><geometry><cylinder radius="0.035" length="0.04"/></geometry></visual>
+  </link>
+  <joint name="laser_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="laser"/>
+    <!-- posisi LiDAR dari tengah robot: x ke depan, z ke atas (meter).
+         Kalau peta terlihat terbalik/berputar 180 derajat, ubah rpy jadi "0 0 3.14159" -->
+    <origin xyz="0 0 0.10" rpy="0 0 0"/>
+  </joint>
+</robot>
